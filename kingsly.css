@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #100f0f;
+  color: #333;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+}
+
+section {
+  padding: 2rem;
+  background: rgb(244, 241, 241);
+  margin: 1rem auto;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 5px 5px rgba(0,0,0,0.1);
+}
+
+.project {
+  margin-bottom: 1.5rem;
+}
+
+footer {
+  background: #333;
+  color: rgb(199, 191, 191);
+  text-align: center;
+  padding: 1rem;
+}
+.a1{
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+}
+
+.skill-icons{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bh{
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid beige
+    margin- bottom 20px;
+  }
+
+  .skill-icons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.skill-icons img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.skill-icons img:hover {
+  transform: scale(1.1);
+}
+.contact-icons {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.contact-icons img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.3s ease;
+}
+
+.contact-icons img:hover {
+  transform: scale(1.2);
+}
